@@ -1,0 +1,10 @@
+# Image Encryption Tool Requirements
+# Python 3.6 or higher required
+
+# PIL/Pillow for image processing
+Pillow>=10.0.0
+
+# NumPy for pixel manipulation
+numpy>=1.24.0
+
+# tkinter is included with standard Python installation
